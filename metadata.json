@@ -1,0 +1,6 @@
+{
+  "name": "The Fitness Warriors Landing Page",
+  "description": "A premium, high-conversion fitness center landing page featuring 3D WebGL elements, smooth animations, WhatsApp/Call integration, and elegant styling for The Fitness Warriors gym.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
